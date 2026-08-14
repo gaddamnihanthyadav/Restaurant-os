@@ -1,0 +1,6 @@
+{
+  "name": "DineFlow POS",
+  "description": "Smart Restaurant POS & Table Management System with real-time floor grid, Kitchen Display System (KDS), Cashier cash settlement gate, dynamic UPI QR billing, and Owner master dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
